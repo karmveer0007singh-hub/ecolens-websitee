@@ -1,0 +1,38 @@
+{
+  "collections": {
+    "users": {
+      "description": "User profiles",
+      "fields": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "name": { "type": "string" },
+        "role": { "type": "string" },
+        "createdAt": { "type": "number" }
+      }
+    },
+    "complaints": {
+      "description": "Complaints reported by users",
+      "fields": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "category": { "type": "string" },
+        "urgency": { "type": "string" },
+        "status": { "type": "string" },
+        "location": {
+          "type": "map",
+          "fields": {
+            "lat": { "type": "number" },
+            "lng": { "type": "number" },
+            "landmark": { "type": "string" }
+          }
+        },
+        "imageUrl": { "type": "string" },
+        "reporterId": { "type": "string" },
+        "reporterName": { "type": "string" },
+        "createdAt": { "type": "number" },
+        "updatedAt": { "type": "number" }
+      }
+    }
+  }
+}
